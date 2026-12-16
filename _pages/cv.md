@@ -43,7 +43,7 @@ Work experience
 
 Skills
 ======
-* Computer Vision Algorithms: Multimodal Perception, Multimodal Reasoning, Vision-Language Models, Multimodal Large Language Models, Image and Video Segmentation, Foundation Models, Multi-Sensor Fusion
+* Computer Vision Algorithms: World Model, Multimodal Perception, Multimodal Reasoning, Vision-Language Models, Autonomous Driving, Foundation Models, Multi-Sensor Fusion
 * Deep Learning Frameworks: PyTorch, DeepSpeed, Detectron2, TensorFlow, Linux, OpenCV, CUDA, MMCV
 * Technologies & Tools: Bitbucket, Hugging Face, Docker, Visual Studio
 * Languages: Python, C/C++, MATLAB, Git, Bash
@@ -54,15 +54,15 @@ Publications
 ======
 * **[IEEE-TIP 2026]** [Learning Flow-Guided Registration for RGB–Event Semantic Segmentation](https://www.arxiv.org/abs/2505.01548) <br>
 <small>**Zhen Yao**, Xiaowen Ying, Zhiyu Zhu, and Mooi Choo Chuah. IEEE Transactions on Image Processing (TIP), 2026.</small>
-* **[WACV 2027]** [Disa: Saliency-aware foreground-background disentangled framework for open-vocabulary semantic segmentation](https://arxiv.org/abs/2601.20064) <br>
+* **[WACV 2027 Oral]** [Disa: Saliency-aware foreground-background disentangled framework for open-vocabulary semantic segmentation](https://arxiv.org/abs/2601.20064) <br>
 <small>**Zhen Yao**, Xin Li, Taotao Jing, Shuai Zhang, and Mooi Choo Chuah. IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2027.</small>
-* **[WACV 2027]** [RINO: Relational Graph Neural Networks for Open-Vocabulary Semantic Segmentation]() <br>
+* **[WACV 2027 Oral]** [RINO: Relational Graph Neural Networks for Open-Vocabulary Semantic Segmentation]() <br>
 <small>**Zhen Yao**, Houliang Zhou, Haoyan Xu, and Mooi Choo Chuah. IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2027.</small>
-* **[WACV 2027]** [Beyond Correlation: Causal Token Pruning for Efficient Vision-Language Model Inference]() <br>
+* **[WACV 2027 Oral]** [Beyond Correlation: Causal Token Pruning for Efficient Vision-Language Model Inference]() <br>
 <small>Zhihao Zheng, **Zhen Yao**, Xiaowen Ying, Shuai Zhang, Jiancheng Lyu, and Mooi Choo Chuah. IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2027.</small>
-* **[EMBC 2026]** [MIA FewSL: Few-Shot Segmentation with Foundation Models for Data-Efficient Whole Slide Histopathology Annotation]() <br>
+* **[EMBC 2026 Oral]** [MIA FewSL: Few-Shot Segmentation with Foundation Models for Data-Efficient Whole Slide Histopathology Annotation]() <br>
 <small>**Zhen Yao**, Erik Ames Burlingame, Chaitanya Parmar, Brendon Lutnick, Patricia Raciti, Kristopher Standish, Albert Juan Ramon, Brandon Ginley. International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), 2026.</small>
-* **[ICASSP 2026]** [ChromouVQA: Benchmarking Vision-Language Models under Chromatic Camouflaged Images](https://www.arxiv.org/abs/2512.05137) <br>
+* **[ICASSP 2026 Oral]** [ChromouVQA: Benchmarking Vision-Language Models under Chromatic Camouflaged Images](https://www.arxiv.org/abs/2512.05137) <br>
 <small>Yunfei Zhang, Yizhuo He, Yuanxun Shao, Zhengtao Yao, Haoyan Xu, Junhao Dong, **Zhen Yao**, Zhikang Dong. IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2026.</small>
 * **[WACV 2025]** [Event-guided Low-light Video Semantic Segmentation](https://openaccess.thecvf.com/content/WACV2025/html/Yao_Event-Guided_Low-Light_Video_Semantic_Segmentation_WACV_2025_paper.html) <br>
 <small>**Zhen Yao**, and Mooi Choo Chuah. IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2025.</small>
