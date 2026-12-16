@@ -18,12 +18,12 @@ Conference/Journal reviewing
 * International Conference on Machine Learning (ICML), 2026
 * International Conference on Computer Vision (ICCV), 2025
 * European Conference on Computer Vision (ECCV), 2026
-* ACM International Conference on Multimedia (ACM MM), 2025 - 2026
 * IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2025 - 2027
 * IEEE Transactions on Intelligent Transportation Systems	(IEEE T-ITS)
 
 Workshop organizing
 ======
+* WACV 2027 Workshop: Multi-Faceted Analysis for Video Understanding, Technical Program Committee
 * CVPR 2025 Workshop: 8th Workshop on Efficient Deep Learning for Computer Vision, Technical Program Committee
 
 Teaching
