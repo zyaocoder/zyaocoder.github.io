@@ -12,8 +12,8 @@ I am a Machine Learning Engineer at Woven by Toyota. Before joining Woven, I obt
 My research focuses on Multimodal and Computer Vision. I have served as a reviewer for top-tier CV/ML/AI conferences (CVPR, ICML, ICCV, ECCV) as well as leading journals (PR, IEEE TITS).
 
 <strong>Research Interests:</strong>
+* World Model
 * Multimodal Reasoning
 * Multimodal Perception
-* Vision-Language Model
-* Image/Video Segmentation
+* Autonomous Driving
 * Multi-sensor Fusion
